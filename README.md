@@ -6,7 +6,7 @@ I didn’t just want a place to dump code—I wanted something that clearly show
 
 Overview
 
-Type: Personal portfolio
+Type: Personal portfolio 
 
 Purpose: Show my work, skills, and growth as a developer
 
